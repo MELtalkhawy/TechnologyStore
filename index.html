@@ -79,6 +79,26 @@
     .touch-btn {
       min-height: 44px;
     }
+    .product-cover-box {
+      width: 100%;
+      height: 118px;
+      min-height: 118px;
+    }
+    .product-cover-box-lg {
+      width: 100%;
+      height: 195px;
+      min-height: 195px;
+    }
+    @media (min-width: 640px) {
+      .product-cover-box {
+        height: 160px;
+        min-height: 160px;
+      }
+      .product-cover-box-lg {
+        height: 220px;
+        min-height: 220px;
+      }
+    }
     .tech-grid {
       background-image:
         radial-gradient(circle at 15% 15%, rgba(6, 182, 212, 0.14), transparent 38%),
@@ -377,39 +397,39 @@
   <!-- MAIN STOREFRONT HOME VIEW -->
   <main id="storefrontView" class="flex-1">
 
-    <!-- Official Store Brand Identity & Cover Showcase Banner -->
-    <section id="brandShowcaseSection" class="max-w-7xl mx-auto px-4 sm:px-6 pt-5 pb-2">
-      <div class="glass rounded-3xl overflow-hidden border border-cyan-500/25 shadow-2xl shadow-cyan-950/40 grid grid-cols-1 lg:grid-cols-12">
-        <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-center gap-4">
-          <div class="flex items-center gap-4">
-            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden ring-2 ring-cyan-400/60 shadow-xl shadow-cyan-500/30 shrink-0 bg-navy-950">
+    <!-- Official Store Brand Identity & Cover Showcase Banner (Compact on Mobile) -->
+    <section id="brandShowcaseSection" class="max-w-7xl mx-auto px-3 sm:px-6 pt-3 sm:pt-5 pb-2">
+      <div class="glass rounded-2xl sm:rounded-3xl overflow-hidden border border-cyan-500/25 shadow-2xl shadow-cyan-950/40 grid grid-cols-1 lg:grid-cols-12">
+        <div class="lg:col-span-6 p-4 sm:p-8 flex flex-col justify-center gap-3 sm:gap-4">
+          <div class="flex items-center gap-3 sm:gap-4">
+            <div class="w-12 h-12 sm:w-20 sm:h-20 rounded-xl sm:rounded-2xl overflow-hidden ring-2 ring-cyan-400/60 shadow-xl shadow-cyan-500/30 shrink-0 bg-navy-950">
               <img src="images/logo.jpg" alt="الشعار الرسمي لمتجر تكنولوجيا الالكتروني" class="w-full h-full object-cover" />
             </div>
-            <div>
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 mb-1">
-                <i data-lucide="badge-check" class="w-3.5 h-3.5"></i>
+            <div class="min-w-0">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 mb-1">
+                <i data-lucide="badge-check" class="w-3 h-3 sm:w-3.5 sm:h-3.5"></i>
                 <span>المتجر الرسمي المعتمد</span>
               </span>
-              <h2 class="text-xl sm:text-2xl md:text-3xl font-black bg-gradient-to-l from-white via-cyan-200 to-purple-300 bg-clip-text text-transparent">
+              <h2 class="text-base sm:text-2xl md:text-3xl font-black bg-gradient-to-l from-white via-cyan-200 to-purple-300 bg-clip-text text-transparent">
                 مـتـجـر تـكـنـولـوجـيـا الاكـتـرونـي
               </h2>
             </div>
           </div>
-          <p class="text-sm text-slate-300 leading-relaxed">
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-2 sm:line-clamp-none">
             منصتك الرقمية الشاملة للاشتراكات الأصلية، برامج الذكاء الاصطناعي والتصميم، شحن الألعاب، بطاقات الرصيد، والكتب والدورات الرقمية بتسليم فوري وضمان كامل المدة.
           </p>
-          <div class="flex flex-wrap items-center gap-2.5 pt-1">
-            <button id="shareStoreBtn" type="button" class="px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-cyan-400/40 text-cyan-300 text-xs sm:text-sm font-bold flex items-center gap-2 transition">
+          <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 pt-0.5">
+            <button id="shareStoreBtn" type="button" class="touch-btn px-3 sm:px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 border border-cyan-400/40 text-cyan-300 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 transition">
               <i data-lucide="share-2" class="w-4 h-4"></i>
-              <span>مشاركة رابط المتجر</span>
+              <span>مشاركة المتجر</span>
             </button>
-            <button type="button" data-nav="categories" class="neon-btn px-5 py-2.5 rounded-xl text-white text-xs sm:text-sm font-bold flex items-center gap-2">
+            <button type="button" data-nav="categories" class="touch-btn neon-btn px-3 sm:px-5 py-2 rounded-xl text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5">
               <span>تصفح الأقسام</span>
               <i data-lucide="arrow-down" class="w-4 h-4"></i>
             </button>
           </div>
         </div>
-        <div class="lg:col-span-6 relative min-h-[210px] sm:min-h-[250px] overflow-hidden bg-navy-950">
+        <div class="lg:col-span-6 relative h-[155px] sm:h-auto sm:min-h-[250px] overflow-hidden bg-navy-950">
           <img src="images/brand-cover.jpg" alt="صورة العرض الرسمية لمتجر تكنولوجيا الالكتروني" class="w-full h-full object-cover" />
           <div class="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-navy-950/60"></div>
           <div class="absolute bottom-3 left-3 px-3 py-1.5 rounded-xl bg-navy-950/80 border border-cyan-400/30 backdrop-blur text-[11px] font-bold text-cyan-200 flex items-center gap-1.5">
@@ -421,9 +441,9 @@
     </section>
 
     <!-- Hero Banner Carousel -->
-    <section id="heroSection" class="max-w-7xl mx-auto px-4 sm:px-6 pt-5 pb-4">
-      <div class="relative rounded-3xl overflow-hidden border border-cyan-500/25 shadow-2xl shadow-cyan-950/50 bg-navy-900 min-h-[340px] sm:min-h-[410px] md:min-h-[440px]">
-        <div id="heroSlides" class="relative w-full h-[360px] sm:h-[420px] md:h-[450px]">
+    <section id="heroSection" class="max-w-7xl mx-auto px-3 sm:px-6 pt-2 sm:pt-4 pb-3">
+      <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden border border-cyan-500/25 shadow-2xl shadow-cyan-950/50 bg-navy-900 min-h-[235px] sm:min-h-[410px] md:min-h-[440px]">
+        <div id="heroSlides" class="relative w-full h-[240px] sm:h-[420px] md:h-[450px]">
           <!-- Slide 1 -->
           <div class="hero-slide absolute inset-0 opacity-100 z-10" data-slide="0">
             <img src="images/hero-1.jpg" alt="برامج التصميم والذكاء الاصطناعي" class="w-full h-full object-cover" />
@@ -434,10 +454,10 @@
                   <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
                   <span>كتالوج شامل — 31 منتجاً رقمياً أصلياً</span>
                 </span>
-                <h1 class="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-snug">
+                <h1 class="text-lg sm:text-4xl md:text-5xl font-black text-white leading-snug">
                   أقوى اشتراكات التصميم و<span class="text-cyan-400">الذكاء الاصطناعي</span> بتسليم فوري
                 </h1>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                <p class="hidden sm:block text-slate-300 text-sm sm:text-base leading-relaxed">
                   ChatGPT Plus وMidjourney وCanva Pro وAdobe Creative Cloud وCapCut Pro بأسعار منافسة وضمان كامل المدة.
                 </p>
                 <div class="flex flex-wrap items-center gap-3 pt-1">
@@ -463,10 +483,10 @@
                   <i data-lucide="gamepad-2" class="w-3.5 h-3.5"></i>
                   <span>شحن فوري للألعاب والبطاقات الرقمية</span>
                 </span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-snug">
+                <h2 class="text-lg sm:text-4xl md:text-5xl font-black text-white leading-snug">
                   ببجي وفري فاير وروبلوكس و<span class="text-purple-400">فالورانت وبطاقات آيتونز</span>
                 </h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                <p class="hidden sm:block text-slate-300 text-sm sm:text-base leading-relaxed">
                   شحن مباشر بالـ ID أو استلام كود فوري في ثوانٍ مع دعم كامل للدفع بالدينار الليبي أو الدولار الأمريكي.
                 </p>
                 <div class="flex flex-wrap items-center gap-3 pt-1">
@@ -492,10 +512,10 @@
                   <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
                   <span>ويندوز وأوفيس وVPN ومنصات ترفيه 4K</span>
                 </span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-snug">
+                <h2 class="text-lg sm:text-4xl md:text-5xl font-black text-white leading-snug">
                   حماية <span class="text-sky-400">NordVPN وWindows 11</span> وترفيه Netflix وOSN+ وIPTV
                 </h2>
-                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                <p class="hidden sm:block text-slate-300 text-sm sm:text-base leading-relaxed">
                   كل ما تحتاجه من مفاتيح تفعيل رسمية وبرامج حماية ومنصات بث بأعلى جودة في مكان واحد.
                 </p>
                 <div class="flex flex-wrap items-center gap-3 pt-1">
@@ -587,7 +607,7 @@
     </section>
 
     <!-- Main Categories Grid -->
-    <section id="categoriesSection" class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+    <section id="categoriesSection" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 sm:py-8">
       <div class="flex flex-wrap items-end justify-between gap-3 mb-6">
         <div>
           <span class="text-xs font-bold text-cyan-400">الأقسام الستة المستقلة</span>
@@ -598,11 +618,11 @@
           <i data-lucide="arrow-down" class="w-4 h-4"></i>
         </button>
       </div>
-      <div id="categoriesGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3.5 sm:gap-4"></div>
+      <div id="categoriesGrid" class="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4"></div>
     </section>
 
     <!-- Best Sellers Section -->
-    <section id="bestsellersSection" class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+    <section id="bestsellersSection" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 sm:py-8">
       <div class="flex items-end justify-between gap-3 mb-6">
         <div>
           <span class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400">
@@ -612,11 +632,11 @@
           <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">الأكثر مبيعاً</h2>
         </div>
       </div>
-      <div id="bestsellersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      <div id="bestsellersGrid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-5"></div>
     </section>
 
     <!-- New Arrivals Section -->
-    <section id="newarrivalsSection" class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+    <section id="newarrivalsSection" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 sm:py-8">
       <div class="flex items-end justify-between gap-3 mb-6">
         <div>
           <span class="inline-flex items-center gap-1.5 text-xs font-bold text-purple-400">
@@ -626,12 +646,12 @@
           <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-0.5">وصل حديثاً</h2>
         </div>
       </div>
-      <div id="newarrivalsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+      <div id="newarrivalsGrid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-5"></div>
     </section>
 
     <!-- Complete Filterable Catalog -->
-    <section id="catalogSection" class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
-      <div class="glass rounded-3xl p-5 sm:p-7 border border-cyan-500/20">
+    <section id="catalogSection" class="max-w-7xl mx-auto px-3 sm:px-6 py-5 sm:py-10">
+      <div class="glass rounded-2xl sm:rounded-3xl p-3 sm:p-7 border border-cyan-500/20">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-white">الكتالوج الشامل للمنتجات الرقمية</h2>
@@ -653,7 +673,7 @@
         <div id="catalogFilterTabs" class="touch-scroll-x flex sm:flex-wrap items-center gap-2 mb-6 overflow-x-auto no-scrollbar pb-1"></div>
 
         <!-- Products Grid -->
-        <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+        <div id="catalogGrid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 sm:gap-5"></div>
 
         <!-- Empty Search/Filter State -->
         <div id="catalogEmptyState" class="hidden text-center py-14 space-y-3">
@@ -707,7 +727,7 @@
       </div>
     </div>
 
-    <div id="catPageGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+    <div id="catPageGrid" class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 sm:gap-5"></div>
     <div id="catPageEmpty" class="hidden glass rounded-3xl p-12 text-center space-y-3">
       <div class="w-14 h-14 mx-auto rounded-2xl bg-slate-800/80 flex items-center justify-center text-slate-400">
         <i data-lucide="package-x" class="w-7 h-7"></i>
@@ -1287,7 +1307,7 @@
   </div>
 
   <!-- FLOATING WHATSAPP SUPPORT BUTTON (Bottom-Left) -->
-  <a href="https://wa.me/218915916468?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب" title="تواصل معنا عبر واتساب" class="fixed bottom-5 left-5 z-30 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-[#25D366]/40 flex items-center justify-center transition hover:scale-110 ring-4 ring-[#25D366]/20">
+  <a href="https://wa.me/218915916468?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%85%D8%AA%D8%AC%D8%B1%20%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86..." target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب" title="تواصل معنا عبر واتساب" class="fixed bottom-4 left-4 sm:bottom-5 sm:left-5 z-30 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl shadow-[#25D366]/40 flex items-center justify-center transition hover:scale-110 ring-4 ring-[#25D366]/20">
     <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2C6.502 2 2 6.501 2 12.031c0 1.768.463 3.495 1.341 5.018L2 22l5.083-1.333a9.99 9.99 0 0 0 4.948 1.31c5.529 0 10.031-4.502 10.031-10.031C22.062 6.501 17.56 2 12.031 2zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.506.075-1.158.107-1.872-.12-.434-.138-.99-.324-1.7-.631-2.99-1.291-4.941-4.316-5.091-4.516-.149-.2-1.213-1.615-1.213-3.081 0-1.466.767-2.187 1.039-2.485.272-.298.594-.373.792-.373.198 0 .396.002.57.01.183.009.429-.07.671.512.248.596.842 2.054.916 2.203.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.173.298.771 1.272 1.656 2.061 1.139 1.015 2.099 1.33 2.397 1.479.298.149.471.124.645-.075.174-.199.743-.868.941-1.166.198-.298.396-.248.669-.149.273.099 1.733.818 2.031.967.298.149.496.224.57.348.074.124.074.72-.172 1.413z"/></svg>
   </a>
 
@@ -1298,7 +1318,7 @@
 
   <!-- TOAST CONTAINER -->
     <!-- FLOATING CART BUTTON (Follows Page Scroll Up & Down — Bottom-Right) -->
-  <button id="floatingCartBtn" type="button" aria-label="فتح سلة المشتريات" title="سلة المشتريات" class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full neon-btn text-white shadow-xl shadow-cyan-500/40 flex items-center justify-center transition hover:scale-110 ring-4 ring-cyan-400/20">
+  <button id="floatingCartBtn" type="button" aria-label="فتح سلة المشتريات" title="سلة المشتريات" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-30 w-12 h-12 sm:w-14 sm:h-14 rounded-full neon-btn text-white shadow-xl shadow-cyan-500/40 flex items-center justify-center transition hover:scale-110 ring-4 ring-cyan-400/20">
     <i data-lucide="shopping-cart" class="w-6 h-6"></i>
     <span id="floatingCartBadge" class="absolute -top-1 -left-1 min-w-[22px] h-[22px] px-1 rounded-full bg-rose-500 border-2 border-navy-950 text-white text-[11px] font-black flex items-center justify-center shadow">0</span>
   </button>
@@ -2680,10 +2700,10 @@
           : (product.category === 'streaming' || product.category === 'subscriptions' ? 'Subscription' : 'Digital')));
 
         const shortTitle = product.title.length > 34 ? product.title.slice(0, 32) + '…' : product.title;
-        const heightPx = large ? '220px' : '160px';
+        const boxClass = large ? 'product-cover-box-lg' : 'product-cover-box';
 
         const coverHTML = `
-          <div class="cover-artwork w-full relative flex flex-col items-center justify-center overflow-hidden select-none ${!avail ? 'grayscale opacity-75' : ''}" style="width:100%; height:${heightPx}; min-height:${heightPx}; background:${bgGradient};">
+          <div class="cover-artwork ${boxClass} relative flex flex-col items-center justify-center overflow-hidden select-none ${!avail ? 'grayscale opacity-75' : ''}" style="background:${bgGradient};">
             <!-- Decorative subtle vector waves -->
             <svg class="absolute inset-0 w-full h-full pointer-events-none" style="opacity:0.16;" viewBox="0 0 320 160" preserveAspectRatio="none">
               <circle cx="275" cy="28" r="42" fill="#ffffff" fill-opacity="0.22"/>
@@ -2693,11 +2713,11 @@
             </svg>
 
             <!-- Large Centered Icon + Product Name -->
-            <div class="relative z-10 flex flex-col items-center justify-center gap-2 px-4 text-center">
-              <div class="${large ? 'w-20 h-20' : 'w-14 h-14'} rounded-2xl flex items-center justify-center shadow-xl" style="background:rgba(0,0,0,0.24); border:1px solid rgba(255,255,255,0.30); backdrop-filter:blur(6px);">
+            <div class="relative z-10 flex flex-col items-center justify-center gap-1.5 sm:gap-2 px-2 sm:px-4 text-center">
+              <div class="${large ? 'w-16 h-16 sm:w-20 sm:h-20' : 'w-11 h-11 sm:w-14 sm:h-14'} rounded-xl sm:rounded-2xl flex items-center justify-center shadow-xl p-2" style="background:rgba(0,0,0,0.24); border:1px solid rgba(255,255,255,0.30); backdrop-filter:blur(6px);">
                 ${iconSvg}
               </div>
-              <div class="font-extrabold text-white ${large ? 'text-sm sm:text-base' : 'text-xs'} leading-snug line-clamp-1 max-w-[230px]" style="text-shadow:0 2px 8px rgba(0,0,0,0.45);">
+              <div class="hidden sm:block font-extrabold text-white ${large ? 'text-sm sm:text-base' : 'text-xs'} leading-snug line-clamp-1 max-w-[230px]" style="text-shadow:0 2px 8px rgba(0,0,0,0.45);">
                 ${escapeHTML(shortTitle)}
               </div>
             </div>
@@ -2712,7 +2732,7 @@
         // لا نستخدم وسم <img> إلا إذا كان هناك رابط صورة خارجي صالح فعلاً بامتداد صورة
         if (isValidProductImageUrl(product.imageUrl)) {
           return `
-            <div class="w-full relative overflow-hidden" style="width:100%; height:${heightPx}; min-height:${heightPx}; background:${bgGradient};">
+            <div class="${boxClass} relative overflow-hidden" style="background:${bgGradient};">
               <img src="${escapeAttr(product.imageUrl)}" alt="${escapeAttr(product.title)}" class="w-full h-full object-cover ${!avail ? 'grayscale opacity-60' : ''}" onerror="this.remove();" />
               <div class="absolute inset-0 -z-10">${coverHTML}</div>
             </div>
@@ -2721,62 +2741,60 @@
         return coverHTML;
       }
 
-      // Render Product Card
+      // Render Product Card (Sleek 2-Column Mobile App Style on iPhone/Android + Rich Desktop Card)
       function createProductCardHTML(product) {
         const firstVar = product.variants[0];
         const cat = state.categories.find(c => c.id === product.category);
         const avail = isProductAvailable(product);
 
         return `
-          <article class="glass-card ${!avail ? 'out-of-stock-card opacity-85' : ''} rounded-2xl overflow-hidden flex flex-col justify-between group">
+          <article class="glass-card ${!avail ? 'out-of-stock-card opacity-85' : ''} rounded-2xl overflow-hidden flex flex-col justify-between group min-w-0">
             <div>
-              <div class="relative w-full cursor-pointer open-product-trigger overflow-hidden" style="height:160px; min-height:160px;" data-product-id="${escapeAttr(product.id)}">
+              <div class="relative w-full product-cover-box cursor-pointer open-product-trigger overflow-hidden" data-product-id="${escapeAttr(product.id)}">
                 ${ProductCover(product, false)}
                 ${avail
-                  ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-navy-950/80 text-cyan-300 border border-cyan-400/30 backdrop-blur">${escapeHTML(product.badge)}</span>`
-                  : `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-rose-950/90 text-rose-300 border border-rose-500/50 backdrop-blur">غير متوفر حالياً</span>`
+                  ? `<span class="hidden sm:inline-block absolute top-2.5 right-2.5 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-navy-950/80 text-cyan-300 border border-cyan-400/30 backdrop-blur">${escapeHTML(product.badge)}</span>`
+                  : `<span class="absolute top-2 right-2 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg text-[10px] sm:text-[11px] font-extrabold bg-rose-950/90 text-rose-300 border border-rose-500/50 backdrop-blur">غير متوفر</span>`
                 }
-                <span class="absolute top-3 left-3 px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950/80 text-amber-300 flex items-center gap-1 backdrop-blur">
+                <span class="hidden sm:flex absolute top-2.5 left-2.5 px-2 py-1 rounded-lg text-[11px] font-bold bg-navy-950/80 text-amber-300 items-center gap-1 backdrop-blur">
                   <i data-lucide="star" class="w-3 h-3 fill-amber-400 text-amber-400"></i>
                   ${product.rating}
                 </span>
                 ${avail
-                  ? `<span class="absolute bottom-2.5 right-3 px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-950/85 text-emerald-300 border border-emerald-500/30">متوفر (${product.stock})</span>`
-                  : `<span class="absolute bottom-2.5 right-3 px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-900/90 text-slate-400 border border-slate-700">المخزون: 0</span>`
+                  ? `<span class="hidden sm:inline-block absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-950/85 text-emerald-300 border border-emerald-500/30">متوفر (${product.stock})</span>`
+                  : ``
                 }
               </div>
-              <div class="p-4 space-y-2">
-                <div class="flex flex-wrap items-center justify-between gap-1.5">
-                  <span class="text-[11px] font-semibold text-cyan-400">${cat ? escapeHTML(cat.short) : ''}</span>
-                  <div class="flex items-center gap-1">
-                    ${product.sku ? `<span class="code-font text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700">${escapeHTML(product.sku)}</span>` : ''}
-                    ${product.fileType ? `<span class="code-font text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-200 border border-purple-400/35">${escapeHTML(product.fileType)}</span>` : ''}
-                  </div>
+              <div class="p-2.5 sm:p-4 space-y-1 sm:space-y-2">
+                <div class="flex items-center justify-between gap-1">
+                  <span class="text-[10px] sm:text-[11px] font-semibold text-cyan-400 truncate">${cat ? escapeHTML(cat.short) : ''}</span>
+                  ${product.sku ? `<span class="hidden sm:inline-block code-font text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700">${escapeHTML(product.sku)}</span>` : ''}
                 </div>
-                <h3 class="font-extrabold text-sm sm:text-base text-white line-clamp-1 cursor-pointer hover:text-cyan-300 transition open-product-trigger" data-product-id="${escapeAttr(product.id)}">
+                <h3 class="font-extrabold text-xs sm:text-base text-white line-clamp-2 sm:line-clamp-1 leading-snug min-h-[2.1rem] sm:min-h-0 cursor-pointer hover:text-cyan-300 transition open-product-trigger" data-product-id="${escapeAttr(product.id)}">
                   ${escapeHTML(product.title)}
                 </h3>
-                <p class="text-xs text-slate-400 line-clamp-2 leading-relaxed min-h-[2.4rem]">${escapeHTML(product.shortDesc)}</p>
+                <p class="hidden sm:block text-xs text-slate-400 line-clamp-2 leading-relaxed min-h-[2.4rem]">${escapeHTML(product.shortDesc)}</p>
               </div>
             </div>
-            <div class="px-4 pb-4 pt-3 border-t border-slate-800/70 space-y-2.5">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-[11px] text-slate-400">${product.variants.length > 1 ? 'يبدأ من' : 'السعر'}</span>
-                <span class="font-black text-base sm:text-lg ${avail ? 'text-cyan-400' : 'text-slate-500 line-through'}">${formatVariantPrice(firstVar, 1)}</span>
+            <div class="px-2.5 pb-2.5 pt-2 sm:px-4 sm:pb-4 sm:pt-3 border-t border-slate-800/70 space-y-2">
+              <div class="flex items-center justify-between gap-1">
+                <span class="hidden sm:inline text-[11px] text-slate-400">${product.variants.length > 1 ? 'يبدأ من' : 'السعر'}</span>
+                <span class="font-black text-sm sm:text-lg ${avail ? 'text-cyan-400' : 'text-slate-500 line-through'}">${formatVariantPrice(firstVar, 1)}</span>
+                <span class="sm:hidden text-[10px] text-amber-400 font-bold flex items-center gap-0.5">★ ${product.rating}</span>
               </div>
               ${avail ? `
-                <div class="flex flex-col sm:flex-row items-stretch gap-2 w-full">
-                  <button type="button" class="quick-add-btn touch-btn w-full sm:flex-1 px-3 py-2.5 rounded-xl bg-navy-800 hover:bg-cyan-500/20 border border-cyan-500/35 text-cyan-300 text-xs font-bold flex items-center justify-center gap-1.5 transition" data-product-id="${escapeAttr(product.id)}" aria-label="أضف إلى السلة">
-                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                    <span>أضف إلى السلة</span>
+                <div class="flex items-stretch gap-1.5 sm:gap-2 w-full">
+                  <button type="button" class="quick-add-btn min-h-[38px] sm:min-h-[44px] flex-1 px-2 sm:px-3 py-2 rounded-xl neon-btn sm:bg-none sm:bg-navy-800 sm:hover:bg-cyan-500/20 sm:border sm:border-cyan-500/35 text-white sm:text-cyan-300 text-[11px] sm:text-xs font-bold flex items-center justify-center gap-1 transition" data-product-id="${escapeAttr(product.id)}" aria-label="أضف إلى السلة">
+                    <i data-lucide="shopping-cart" class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0"></i>
+                    <span>أضف للسلة</span>
                   </button>
-                  <button type="button" class="open-product-trigger touch-btn w-full sm:w-auto px-4 py-2.5 rounded-xl neon-btn text-white text-xs font-bold flex items-center justify-center" data-product-id="${escapeAttr(product.id)}">
+                  <button type="button" class="hidden sm:flex open-product-trigger min-h-[44px] px-4 py-2 rounded-xl neon-btn text-white text-xs font-bold items-center justify-center shrink-0" data-product-id="${escapeAttr(product.id)}">
                     اشترِ الآن
                   </button>
                 </div>
               ` : `
-                <button type="button" disabled class="touch-btn w-full px-3.5 py-2.5 rounded-xl bg-slate-800/70 border border-slate-700/80 text-slate-400 text-xs font-bold cursor-not-allowed flex items-center justify-center gap-1.5 opacity-75">
-                  <i data-lucide="ban" class="w-4 h-4 text-rose-400"></i>
+                <button type="button" disabled class="min-h-[38px] sm:min-h-[44px] w-full px-2 py-2 rounded-xl bg-slate-800/70 border border-slate-700/80 text-slate-400 text-[11px] sm:text-xs font-bold cursor-not-allowed flex items-center justify-center gap-1 opacity-75">
+                  <i data-lucide="ban" class="w-3.5 h-3.5 text-rose-400 shrink-0"></i>
                   <span>غير متوفر حالياً</span>
                 </button>
               `}
@@ -2815,13 +2833,13 @@
           const catProds = state.products.filter(p => p.category === cat.id);
           const availCnt = catProds.filter(isProductAvailable).length;
           return `
-            <button type="button" data-open-cat-page="${escapeAttr(cat.id)}" class="hero-cat-page-btn glass-card rounded-2xl p-4 text-right flex flex-col items-start gap-3">
-              <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${cat.gradient} flex items-center justify-center text-white shadow-lg">
+            <button type="button" data-open-cat-page="${escapeAttr(cat.id)}" class="hero-cat-page-btn glass-card rounded-2xl p-2.5 sm:p-4 text-center sm:text-right flex flex-col items-center sm:items-start gap-2 sm:gap-3">
+              <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br ${cat.gradient} flex items-center justify-center text-white shadow-lg shrink-0">
                 <i data-lucide="${cat.icon}" class="w-5 h-5"></i>
               </div>
-              <div>
-                <div class="font-extrabold text-sm text-white leading-snug">${escapeHTML(cat.short)}</div>
-                <div class="text-xs text-slate-400 mt-0.5">${catProds.length} منتج (${availCnt} متوفر)</div>
+              <div class="min-w-0 w-full">
+                <div class="font-extrabold text-[11px] sm:text-sm text-white leading-tight line-clamp-1">${escapeHTML(cat.short)}</div>
+                <div class="text-[10px] sm:text-xs text-slate-400 mt-0.5">${catProds.length} منتج</div>
               </div>
             </button>
           `;
