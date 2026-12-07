@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://technologystore.digital/sitemap.xml
